@@ -1,0 +1,21 @@
+services:
+  default:
+    build:
+      dockerfile: docker/default/Dockerfile
+      context: .
+    ports:
+      - "127.0.0.1:3000:3000"
+
+  secure:
+    build:
+      dockerfile: docker/secure/Dockerfile
+      context: .
+    ports:
+      - "127.0.0.1:3001:3000"
+
+  minimum:
+    build:
+      dockerfile: docker/minimum/Dockerfile
+      context: .
+    ports:
+      - "127.0.0.1:3002:3000"
